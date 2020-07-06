@@ -1,11 +1,8 @@
 # Flash Backend Routes
 
 ## session
-  - POST /users - create a new user
-
-
-## signup
-  - redirects to session login
+- POST /users - create a new user
+- POST /users/session - sign in a user
 
 ## transaction
   - post /transactions
