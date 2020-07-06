@@ -1,7 +1,7 @@
 # Flash Backend Routes
 
 ## session
-  - login
+  - POST /users - create a new user
 
 
 ## signup
