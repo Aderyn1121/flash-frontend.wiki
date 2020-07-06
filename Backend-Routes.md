@@ -2,7 +2,7 @@
 
 ## session
   - login
-  - 
+
 
 ## signup
   - redirects to session login
