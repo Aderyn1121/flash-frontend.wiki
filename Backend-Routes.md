@@ -5,9 +5,9 @@
 - POST /users/session - sign in a user
 
 ## transaction
-  - post /transactions
-  - get /transactions/:userId
+  - POST /transactions
+  - GET /transactions/:userId
 
 ## reviews
-  - get /reviews/:productId
-  - post /reviews/:productId
+  - GET /reviews/:productId
+  - POST /reviews/:productId
