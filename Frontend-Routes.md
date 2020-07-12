@@ -3,21 +3,14 @@
 ## Home
   - / (Landing page)
 
-## Login
-  - /login
+## Product Category Page
+  - /category/:categoryName
 
-## SignUp
-  - /signup
-
-## Products
+## Product Details Page
   - /products/:productId
 
 ## Cart
-  - /cart/:userId
+  - /cart
 
-## Checkout
-  - /checkout
-
-## Profile
-   - /profile/:userId
-   - /profile/transactions
+## Profile Page
+   - /profile
